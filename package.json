@@ -1,7 +1,7 @@
 {
   "name": "cadviewer-testapp-vue-02",
   "private": true,
-  "version": "12.18.4",
+  "version": "12.34.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
